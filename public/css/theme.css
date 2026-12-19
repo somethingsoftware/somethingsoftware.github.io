@@ -1,0 +1,148 @@
+/* "Bold and Dark" theme layer on top of vanilla Bootstrap 5.3 */
+:root,
+[data-bs-theme="dark"] {
+  --bs-blue: #3763f4;
+  --bs-pink: #dc3dcb;
+  --bs-green: #19f5aa;
+  --bs-teal: #06a0b2;
+  --bs-cyan: #06a0b2;
+
+  --bs-primary: #3763f4;
+  --bs-secondary: #dc3dcb;
+  --bs-success: #19f5aa;
+  --bs-info: #06a0b2;
+  --bs-dark: #27262e;
+
+  --bs-primary-rgb: 55, 99, 244;
+  --bs-secondary-rgb: 220, 61, 203;
+  --bs-success-rgb: 25, 245, 170;
+  --bs-info-rgb: 6, 160, 178;
+  --bs-dark-rgb: 39, 38, 46;
+
+  --bs-font-sans-serif: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --bs-body-line-height: 1.6;
+  --bs-body-color: #fff;
+  --bs-body-color-rgb: 255, 255, 255;
+  --bs-body-bg: #2d2c38;
+  --bs-body-bg-rgb: 45, 44, 56;
+  --bs-secondary-color: rgba(255, 255, 255, 0.75);
+  --bs-secondary-color-rgb: 255, 255, 255;
+  --bs-tertiary-color: rgba(255, 255, 255, 0.5);
+  --bs-tertiary-color-rgb: 255, 255, 255;
+
+  --bs-link-color: #b0bdd3;
+  --bs-link-color-rgb: 176, 189, 211;
+  --bs-link-hover-color: #fff;
+  --bs-link-hover-color-rgb: 255, 255, 255;
+
+  --bs-border-radius: 1rem;
+  --bs-border-radius-sm: 1rem;
+  --bs-border-radius-lg: 1rem;
+  --bs-border-radius-xl: 1rem;
+  --bs-border-radius-xxl: 2rem;
+
+  --bs-box-shadow: 0 0.5rem 1rem rgba(55, 99, 244, 0.15);
+  --bs-box-shadow-sm: 0 0.125rem 0.25rem rgba(55, 99, 244, 0.075);
+  --bs-box-shadow-lg: 0 1rem 3rem rgba(55, 99, 244, 0.175);
+}
+
+a {
+  color: #b0bdd3;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+a:focus,
+a:hover {
+  color: #fff;
+}
+
+p a {
+  text-decoration: underline;
+}
+
+::selection {
+  color: #fff;
+  background: #3763f4;
+  text-shadow: none;
+}
+
+.navbar {
+  background-color: #2d2c38;
+}
+
+#mainNav {
+  border-bottom: 1px solid rgba(45, 45, 45, 0.1);
+  transition: all 0.2s;
+}
+
+#mainNav .navbar-brand {
+  font-weight: 700;
+}
+
+.card {
+  --bs-card-border-width: 0;
+  --bs-card-bg: #2d2c38;
+  background-color: #2d2c38;
+}
+
+.btn {
+  --bs-btn-padding-x: 2rem;
+  --bs-btn-padding-y: 0.6rem;
+  --bs-btn-font-weight: 700;
+  --bs-btn-line-height: 1.6;
+  --bs-btn-border-radius: 2rem;
+}
+
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #3763f4;
+  --bs-btn-border-color: #3763f4;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #2f54cf;
+  --bs-btn-hover-border-color: #2c4fc3;
+  --bs-btn-focus-shadow-rgb: 85, 122, 246;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #2c4fc3;
+  --bs-btn-active-border-color: #294ab7;
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #3763f4;
+  --bs-btn-disabled-border-color: #3763f4;
+}
+
+footer ul li a {
+  color: #b0bdd3;
+}
+
+.bs-icon {
+  --bs-icon-size: 0.75rem;
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--bs-icon-size);
+  width: calc(var(--bs-icon-size) * 2);
+  height: calc(var(--bs-icon-size) * 2);
+  color: var(--bs-primary);
+}
+
+.bs-icon-sm {
+  --bs-icon-size: 1rem;
+}
+
+.bs-icon-md {
+  --bs-icon-size: 1.5rem;
+}
+
+.bs-icon-lg {
+  --bs-icon-size: 2rem;
+}
+
+.bs-icon.bs-icon-primary {
+  color: var(--bs-white);
+  background: var(--bs-primary);
+}
+
+.bs-icon.bs-icon-circle {
+  border-radius: 50%;
+}
